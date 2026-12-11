@@ -1,0 +1,3275 @@
+{
+ "Social Science / Understanding Social Science": {
+  "notes": {
+   "dt": "Four disciplines of social science",
+   "d": {
+    "t": "hub",
+    "x": [
+     "Social Science",
+     "History: past",
+     "Geography: earth & people",
+     "Political Science: power & rules",
+     "Economics: choices & resources"
+    ]
+   },
+   "s": [
+    [
+     "What it is",
+     [
+      "Social science studies people, their societies and how they change.",
+      "It asks questions, collects evidence, compares and draws conclusions.",
+      "Main disciplines: History, Geography, Political Science, Economics."
+     ]
+    ],
+    [
+     "Sources and evidence",
+     [
+      "Primary sources: coins, inscriptions, monuments, letters, maps.",
+      "Secondary sources: books and articles written later by historians.",
+      "Good evidence is checked against more than one source."
+     ]
+    ],
+    [
+     "Why study it",
+     [
+      "Understand our past, surroundings, government and money.",
+      "Helps us become informed, responsible citizens."
+     ]
+    ]
+   ],
+   "k": [
+    "Social science = study of people and society.",
+    "Four main disciplines work together.",
+    "Conclusions need evidence."
+   ],
+   "x": [
+    "Archaeology studies remains of the past; epigraphy studies inscriptions; numismatics studies coins.",
+    "Anthropology studies human societies and cultures.",
+    "BCE means before common era; CE means common era."
+   ],
+   "f": "Ashoka's Brahmi inscriptions were deciphered by James Prinsep in 1837."
+  },
+  "qs": [
+   {
+    "q": "Which discipline studies the past?",
+    "options": [
+     "History",
+     "Geography",
+     "Economics",
+     "Political Science"
+    ],
+    "answer": 0,
+    "why": "History studies past events."
+   },
+   {
+    "q": "An inscription on stone is a",
+    "options": [
+     "primary source",
+     "secondary source",
+     "guess",
+     "modern map"
+    ],
+    "answer": 0,
+    "why": "It was made in that period."
+   },
+   {
+    "q": "Which studies production and money?",
+    "options": [
+     "Economics",
+     "History",
+     "Geography",
+     "Civics only"
+    ],
+    "answer": 0,
+    "why": "Economics deals with resources and choices."
+   },
+   {
+    "q": "Study of power, rules and government is",
+    "options": [
+     "Political Science",
+     "Geography",
+     "History",
+     "Economics"
+    ],
+    "answer": 0,
+    "why": "Politics = power and governance."
+   },
+   {
+    "q": "A textbook written today about Ashoka is a",
+    "options": [
+     "secondary source",
+     "primary source",
+     "coin",
+     "inscription"
+    ],
+    "answer": 0,
+    "why": "Written later by others."
+   },
+   {
+    "q": "Study of the earth and its people is",
+    "options": [
+     "Geography",
+     "History",
+     "Economics",
+     "Civics"
+    ],
+    "answer": 0,
+    "why": "Geography studies places."
+   },
+   {
+    "q": "Coins found in a dig are used to learn",
+    "options": [
+     "about the past",
+     "tomorrow's weather",
+     "election results",
+     "bank rates"
+    ],
+    "answer": 0,
+    "why": "They are historical evidence."
+   },
+   {
+    "q": "Which is a secondary source?",
+    "options": [
+     "A history textbook",
+     "A temple inscription",
+     "An old coin",
+     "A seal"
+    ],
+    "answer": 0,
+    "why": "Written later."
+   },
+   {
+    "q": "Social science helps us become",
+    "options": [
+     "informed citizens",
+     "only traders",
+     "only soldiers",
+     "only farmers"
+    ],
+    "answer": 0,
+    "why": "It builds understanding."
+   },
+   {
+    "q": "Which discipline studies government?",
+    "options": [
+     "Political Science",
+     "Geography",
+     "Archaeology",
+     "Botany"
+    ],
+    "answer": 0,
+    "why": "It studies power and rules."
+   },
+   {
+    "q": "Why compare sources?",
+    "options": [
+     "To check accuracy",
+     "To avoid evidence",
+     "To end research",
+     "To hide facts"
+    ],
+    "answer": 0,
+    "why": "Cross-checking gives reliable results."
+   },
+   {
+    "q": "A map is mainly used in",
+    "options": [
+     "Geography",
+     "Poetry",
+     "Chemistry",
+     "Music"
+    ],
+    "answer": 0,
+    "why": "It shows places."
+   },
+   {
+    "q": "Study of how people use scarce resources is",
+    "options": [
+     "Economics",
+     "History",
+     "Geography",
+     "Anthropology"
+    ],
+    "answer": 0,
+    "why": "Core idea of economics."
+   },
+   {
+    "q": "Evidence means",
+    "options": [
+     "proof used to support a claim",
+     "a rumour",
+     "an opinion only",
+     "a guess"
+    ],
+    "answer": 0,
+    "why": "Conclusions need proof."
+   },
+   {
+    "q": "Social science studies",
+    "options": [
+     "society and people",
+     "only rocks",
+     "only stars",
+     "only plants"
+    ],
+    "answer": 0,
+    "why": "It is about human life."
+   }
+  ]
+ },
+ "Social Science / Shaping of the Earth's Surface": {
+  "notes": {
+   "dt": "Rock cycle",
+   "d": {
+    "t": "cycle",
+    "x": [
+     "Igneous rock",
+     "Weathering & erosion",
+     "Sedimentary rock",
+     "Heat & pressure",
+     "Metamorphic rock",
+     "Melting → magma"
+    ]
+   },
+   "s": [
+    [
+     "Interior of the Earth",
+     [
+      "Layers: crust, mantle, core (outer liquid, inner solid).",
+      "Crust is thinnest; core is hottest."
+     ]
+    ],
+    [
+     "Forces that shape land",
+     [
+      "Internal (endogenic): folding, faulting, volcanoes, earthquakes.",
+      "External (exogenic): weathering, erosion, deposition by rivers, wind, glaciers, waves."
+     ]
+    ],
+    [
+     "Rocks",
+     [
+      "Igneous: cooled magma (granite, basalt).",
+      "Sedimentary: layers of deposits (sandstone, limestone).",
+      "Metamorphic: changed by heat/pressure (marble from limestone)."
+     ]
+    ],
+    [
+     "Landforms",
+     [
+      "Rivers: V-valley, waterfall, delta, meander.",
+      "Glaciers: U-valley, moraine.",
+      "Wind: sand dunes. Waves: cliffs, beaches."
+     ]
+    ]
+   ],
+   "k": [
+    "Internal forces build; external forces wear down.",
+    "Three rock types are linked in the rock cycle.",
+    "Rivers make deltas; glaciers make U-shaped valleys."
+   ],
+   "x": [
+    "The Pacific 'Ring of Fire' has most volcanoes and earthquakes.",
+    "Focus is where an earthquake starts; epicentre is the point on the surface above it.",
+    "A seismograph records earthquake waves."
+   ],
+   "f": "Mount Everest keeps rising a few millimetres every year as plates push."
+  },
+  "qs": [
+   {
+    "q": "Rock formed by cooling magma is",
+    "options": [
+     "igneous",
+     "sedimentary",
+     "metamorphic",
+     "fossil rock"
+    ],
+    "answer": 0,
+    "why": "Magma cooling gives igneous rock."
+   },
+   {
+    "q": "Marble is formed from",
+    "options": [
+     "limestone",
+     "granite",
+     "basalt",
+     "sandstone"
+    ],
+    "answer": 0,
+    "why": "Heat and pressure change limestone."
+   },
+   {
+    "q": "Which is an external force?",
+    "options": [
+     "river erosion",
+     "volcano",
+     "earthquake",
+     "folding"
+    ],
+    "answer": 0,
+    "why": "Rivers wear away land."
+   },
+   {
+    "q": "Landform made by a river at its mouth",
+    "options": [
+     "delta",
+     "moraine",
+     "dune",
+     "U-valley"
+    ],
+    "answer": 0,
+    "why": "Deposition forms a delta."
+   },
+   {
+    "q": "Thinnest layer of the Earth",
+    "options": [
+     "crust",
+     "mantle",
+     "outer core",
+     "inner core"
+    ],
+    "answer": 0,
+    "why": "Crust is the outer thin skin."
+   },
+   {
+    "q": "Sudden shaking of the ground is",
+    "options": [
+     "an earthquake",
+     "erosion",
+     "weathering",
+     "a delta"
+    ],
+    "answer": 0,
+    "why": "Caused by movement in the crust."
+   },
+   {
+    "q": "Breaking of rocks in place is",
+    "options": [
+     "weathering",
+     "erosion",
+     "deposition",
+     "folding"
+    ],
+    "answer": 0,
+    "why": "No transport is involved."
+   },
+   {
+    "q": "Movement of broken material by water or wind is",
+    "options": [
+     "erosion",
+     "weathering",
+     "folding",
+     "faulting"
+    ],
+    "answer": 0,
+    "why": "Erosion carries material."
+   },
+   {
+    "q": "Fold mountains such as the Himalayas formed by",
+    "options": [
+     "folding of crust",
+     "wind",
+     "glaciers only",
+     "rivers only"
+    ],
+    "answer": 0,
+    "why": "Plates pushed together."
+   },
+   {
+    "q": "Molten rock below the surface is",
+    "options": [
+     "magma",
+     "lava",
+     "sand",
+     "soil"
+    ],
+    "answer": 0,
+    "why": "Called lava once it erupts."
+   },
+   {
+    "q": "Sedimentary rocks often contain",
+    "options": [
+     "fossils",
+     "no layers",
+     "only magma",
+     "only gas"
+    ],
+    "answer": 0,
+    "why": "Layers trap remains."
+   },
+   {
+    "q": "A U-shaped valley is made by",
+    "options": [
+     "a glacier",
+     "a river",
+     "wind",
+     "waves"
+    ],
+    "answer": 0,
+    "why": "Glaciers carve wide valleys."
+   },
+   {
+    "q": "Sand dunes are formed by",
+    "options": [
+     "wind",
+     "glaciers",
+     "volcanoes",
+     "rivers"
+    ],
+    "answer": 0,
+    "why": "Wind deposits sand."
+   },
+   {
+    "q": "The hot liquid layer between crust and core is the",
+    "options": [
+     "mantle",
+     "crust",
+     "atmosphere",
+     "hydrosphere"
+    ],
+    "answer": 0,
+    "why": "Mantle lies in between."
+   },
+   {
+    "q": "Large moving slabs of the crust are",
+    "options": [
+     "tectonic plates",
+     "dunes",
+     "deltas",
+     "moraines"
+    ],
+    "answer": 0,
+    "why": "Their movement shapes the surface."
+   }
+  ]
+ },
+ "Social Science / Atmosphere and Climate": {
+  "notes": {
+   "dt": "Layers of the atmosphere (bottom to top)",
+   "d": {
+    "t": "layers",
+    "x": [
+     "Exosphere",
+     "Thermosphere",
+     "Mesosphere",
+     "Stratosphere (ozone layer)",
+     "Troposphere (weather, life)"
+    ]
+   },
+   "s": [
+    [
+     "Atmosphere",
+     [
+      "Gases: nitrogen about 78%, oxygen about 21%, plus carbon dioxide, argon, water vapour.",
+      "Troposphere holds most weather and air."
+     ]
+    ],
+    [
+     "Weather and climate",
+     [
+      "Weather: day-to-day state of air (temperature, rain, wind).",
+      "Climate: average weather over about 30 years or more."
+     ]
+    ],
+    [
+     "Elements",
+     [
+      "Temperature falls with height and latitude.",
+      "Winds blow from high to low pressure.",
+      "Humidity is water vapour in air; rain: convectional, relief, cyclonic."
+     ]
+    ],
+    [
+     "Indian monsoon",
+     [
+      "Seasonal reversal of winds; summer monsoon brings most rain (June–September).",
+      "Factors: latitude, altitude, distance from sea, relief."
+     ]
+    ]
+   ],
+   "k": [
+    "Weather is short-term; climate is long-term.",
+    "Ozone in the stratosphere absorbs harmful UV rays.",
+    "Winds move from high to low pressure."
+   ],
+   "x": [
+    "Air pressure falls with height; it is highest at sea level.",
+    "Sea breeze blows by day, land breeze by night.",
+    "Cyclones are low-pressure systems with strong winds.",
+    "Mawsynram in Meghalaya is among the wettest places on Earth."
+   ],
+   "f": "The ozone layer lies roughly 15–35 km above the Earth."
+  },
+  "qs": [
+   {
+    "q": "Layer where weather occurs",
+    "options": [
+     "Troposphere",
+     "Stratosphere",
+     "Mesosphere",
+     "Exosphere"
+    ],
+    "answer": 0,
+    "why": "Clouds and rain are in the lowest layer."
+   },
+   {
+    "q": "Most abundant gas in air",
+    "options": [
+     "Nitrogen",
+     "Oxygen",
+     "Carbon dioxide",
+     "Argon"
+    ],
+    "answer": 0,
+    "why": "About 78%."
+   },
+   {
+    "q": "Long-term average of weather is",
+    "options": [
+     "climate",
+     "weather",
+     "season",
+     "monsoon only"
+    ],
+    "answer": 0,
+    "why": "Climate is the long-term pattern."
+   },
+   {
+    "q": "Ozone layer lies in the",
+    "options": [
+     "Stratosphere",
+     "Troposphere",
+     "Thermosphere",
+     "Exosphere"
+    ],
+    "answer": 0,
+    "why": "Ozone absorbs UV."
+   },
+   {
+    "q": "Winds blow from",
+    "options": [
+     "high to low pressure",
+     "low to high pressure",
+     "cold to warm only",
+     "sea to space"
+    ],
+    "answer": 0,
+    "why": "Air moves to balance pressure."
+   },
+   {
+    "q": "Instrument measuring air pressure",
+    "options": [
+     "barometer",
+     "thermometer",
+     "rain gauge",
+     "anemometer"
+    ],
+    "answer": 0,
+    "why": "Barometer reads pressure."
+   },
+   {
+    "q": "Rain gauge measures",
+    "options": [
+     "rainfall",
+     "temperature",
+     "wind speed",
+     "humidity"
+    ],
+    "answer": 0,
+    "why": "It collects rain."
+   },
+   {
+    "q": "Rain caused by hills forcing air upward is",
+    "options": [
+     "relief rain",
+     "cyclonic rain",
+     "convectional rain",
+     "acid rain"
+    ],
+    "answer": 0,
+    "why": "Also called orographic."
+   },
+   {
+    "q": "Temperature generally decreases with",
+    "options": [
+     "increasing height",
+     "depth",
+     "moonlight",
+     "ocean size"
+    ],
+    "answer": 0,
+    "why": "Air gets colder upward in troposphere."
+   },
+   {
+    "q": "Water vapour in air is called",
+    "options": [
+     "humidity",
+     "pressure",
+     "insolation",
+     "aridity"
+    ],
+    "answer": 0,
+    "why": "Humidity is moisture content."
+   },
+   {
+    "q": "Sun's energy reaching Earth is",
+    "options": [
+     "insolation",
+     "isobar",
+     "monsoon",
+     "humus"
+    ],
+    "answer": 0,
+    "why": "Incoming solar radiation."
+   },
+   {
+    "q": "Monsoon winds bring most rain to India in",
+    "options": [
+     "summer",
+     "winter",
+     "spring only",
+     "never"
+    ],
+    "answer": 0,
+    "why": "June to September."
+   },
+   {
+    "q": "Gas used by plants in photosynthesis",
+    "options": [
+     "carbon dioxide",
+     "nitrogen",
+     "argon",
+     "neon"
+    ],
+    "answer": 0,
+    "why": "Plants absorb CO2."
+   },
+   {
+    "q": "Greenhouse gases cause",
+    "options": [
+     "global warming",
+     "ozone repair",
+     "cooling",
+     "less rain only"
+    ],
+    "answer": 0,
+    "why": "They trap heat."
+   },
+   {
+    "q": "Planet's average weather over many years is its",
+    "options": [
+     "climate",
+     "season",
+     "day",
+     "storm"
+    ],
+    "answer": 0,
+    "why": "Climate is long-term."
+   }
+  ]
+ },
+ "Social Science / Early Humans and Beginning of Civilisation": {
+  "notes": {
+   "dt": "Journey to civilisation",
+   "d": {
+    "t": "flow",
+    "x": [
+     "Hunter-gatherers",
+     "Fire & tools",
+     "Farming & animals",
+     "Villages",
+     "Towns & cities"
+    ]
+   },
+   "s": [
+    [
+     "Early humans",
+     [
+      "Palaeolithic: hunting, gathering, rough stone tools, fire, caves; nomadic.",
+      "Mesolithic: smaller tools, early animal herding."
+     ]
+    ],
+    [
+     "Neolithic revolution",
+     [
+      "Began farming, pottery, polished tools, settled villages.",
+      "Mehrgarh (Balochistan) is an early farming site."
+     ]
+    ],
+    [
+     "Civilisation",
+     [
+      "Surplus food → crafts, trade, rulers, cities.",
+      "Harappan civilisation: planned towns, drains, standard weights, seals; Mohenjo-daro, Harappa, Dholavira.",
+      "Other early civilisations: Mesopotamia, Egypt, China."
+     ]
+    ]
+   ],
+   "k": [
+    "Farming led to settled life.",
+    "Surplus created towns and specialists.",
+    "Harappan cities had planned streets and drains."
+   ],
+   "x": [
+    "Palaeo means old, Meso middle, Neo new.",
+    "Harappan script is still not fully deciphered.",
+    "Lothal had a dockyard, showing sea trade."
+   ],
+   "f": "Harappan bricks followed a fixed ratio of 1:2:4."
+  },
+  "qs": [
+   {
+    "q": "Early humans who moved for food were",
+    "options": [
+     "nomads",
+     "farmers",
+     "traders",
+     "kings"
+    ],
+    "answer": 0,
+    "why": "Hunter-gatherers moved."
+   },
+   {
+    "q": "Neolithic age is known for",
+    "options": [
+     "farming",
+     "only hunting",
+     "iron",
+     "coins"
+    ],
+    "answer": 0,
+    "why": "Farming began."
+   },
+   {
+    "q": "An early farming site in South Asia",
+    "options": [
+     "Mehrgarh",
+     "Plassey",
+     "Delhi",
+     "Madurai"
+    ],
+    "answer": 0,
+    "why": "Mehrgarh shows early agriculture."
+   },
+   {
+    "q": "A Harappan city feature",
+    "options": [
+     "drainage system",
+     "skyscrapers",
+     "railways",
+     "castles"
+    ],
+    "answer": 0,
+    "why": "Cities had covered drains."
+   },
+   {
+    "q": "Surplus food helped",
+    "options": [
+     "growth of towns",
+     "end of tools",
+     "more hunting",
+     "less trade"
+    ],
+    "answer": 0,
+    "why": "Surplus freed people for other work."
+   },
+   {
+    "q": "Early humans discovered",
+    "options": [
+     "fire",
+     "electricity",
+     "steam engine",
+     "printing"
+    ],
+    "answer": 0,
+    "why": "Fire gave warmth and cooked food."
+   },
+   {
+    "q": "Cave paintings are found at",
+    "options": [
+     "Bhimbetka",
+     "Hampi",
+     "Agra",
+     "Kanpur"
+    ],
+    "answer": 0,
+    "why": "Bhimbetka has rock art."
+   },
+   {
+    "q": "Harappan seals show",
+    "options": [
+     "trade and writing",
+     "only farming",
+     "cars",
+     "coins of Akbar"
+    ],
+    "answer": 0,
+    "why": "Seals were used in trade."
+   },
+   {
+    "q": "Great Bath is at",
+    "options": [
+     "Mohenjo-daro",
+     "Hampi",
+     "Patna",
+     "Ujjain"
+    ],
+    "answer": 0,
+    "why": "A famous Harappan structure."
+   },
+   {
+    "q": "Dholavira is in present-day",
+    "options": [
+     "Gujarat",
+     "Punjab",
+     "Bihar",
+     "Kerala"
+    ],
+    "answer": 0,
+    "why": "Kutch region."
+   },
+   {
+    "q": "Domestication means",
+    "options": [
+     "taming animals and plants",
+     "hunting",
+     "travelling",
+     "burning"
+    ],
+    "answer": 0,
+    "why": "Needed for farming."
+   },
+   {
+    "q": "Palaeolithic tools were made of",
+    "options": [
+     "rough stone",
+     "steel",
+     "plastic",
+     "glass"
+    ],
+    "answer": 0,
+    "why": "Early stone tools."
+   },
+   {
+    "q": "Mesopotamia lay between the rivers",
+    "options": [
+     "Tigris and Euphrates",
+     "Ganga and Yamuna",
+     "Nile and Congo",
+     "Indus and Ravi"
+    ],
+    "answer": 0,
+    "why": "Land of two rivers."
+   },
+   {
+    "q": "Egyptian civilisation grew along the",
+    "options": [
+     "Nile",
+     "Tigris",
+     "Ganga",
+     "Yellow"
+    ],
+    "answer": 0,
+    "why": "The Nile gave fertile soil."
+   },
+   {
+    "q": "Pottery began mainly in the",
+    "options": [
+     "Neolithic age",
+     "Palaeolithic age",
+     "space age",
+     "Iron age only"
+    ],
+    "answer": 0,
+    "why": "Settled life needed storage."
+   }
+  ]
+ },
+ "Social Science / State and Society up to 1000 CE": {
+  "notes": {
+   "dt": "From clans to empires",
+   "d": {
+    "t": "flow",
+    "x": [
+     "Clans & tribes",
+     "Janapadas / Mahajanapadas",
+     "Magadha rises",
+     "Mauryan Empire",
+     "Gupta & regional kingdoms"
+    ]
+   },
+   "s": [
+    [
+     "Early states",
+     [
+      "Janapadas grew into 16 Mahajanapadas (e.g. Magadha, Kosala, Vatsa).",
+      "Magadha became strong: iron, fertile land, rivers."
+     ]
+    ],
+    [
+     "Mauryas and Guptas",
+     [
+      "Chandragupta Maurya founded the empire; Ashoka spread dhamma after Kalinga war.",
+      "Guptas (c. 4th–6th century CE): art, science, Sanskrit literature."
+     ]
+    ],
+    [
+     "South and beyond",
+     [
+      "Cholas, Cheras, Pandyas; Cholas had a strong navy and temple building.",
+      "Administration: kings, officials, taxes, trade, guilds."
+     ]
+    ]
+   ],
+   "k": [
+    "Magadha was the most powerful Mahajanapada.",
+    "Ashoka promoted dhamma.",
+    "Taxes and trade supported states."
+   ],
+   "x": [
+    "Kings collected a share of crops as tax.",
+    "Nalanda was a great centre of learning.",
+    "The iron pillar of Delhi (Gupta period) hardly rusts."
+   ],
+   "f": "The decimal system and the idea of zero developed in India."
+  },
+  "qs": [
+   {
+    "q": "Most powerful Mahajanapada",
+    "options": [
+     "Magadha",
+     "Kosala",
+     "Vatsa",
+     "Avanti"
+    ],
+    "answer": 0,
+    "why": "It became the base of empires."
+   },
+   {
+    "q": "Founder of Mauryan Empire",
+    "options": [
+     "Chandragupta Maurya",
+     "Ashoka",
+     "Samudragupta",
+     "Harsha"
+    ],
+    "answer": 0,
+    "why": "He established it."
+   },
+   {
+    "q": "Ashoka changed after the war of",
+    "options": [
+     "Kalinga",
+     "Plassey",
+     "Panipat",
+     "Haldighati"
+    ],
+    "answer": 0,
+    "why": "Kalinga's suffering moved him."
+   },
+   {
+    "q": "Gupta period is known for",
+    "options": [
+     "art, science and literature",
+     "no learning",
+     "only war",
+     "no trade"
+    ],
+    "answer": 0,
+    "why": "A time of cultural growth."
+   },
+   {
+    "q": "State income came mainly from",
+    "options": [
+     "taxes",
+     "gifts only",
+     "loans only",
+     "tourism"
+    ],
+    "answer": 0,
+    "why": "Taxes funded administration."
+   },
+   {
+    "q": "Ashoka's edicts were written on",
+    "options": [
+     "rocks and pillars",
+     "paper",
+     "plastic",
+     "cloth"
+    ],
+    "answer": 0,
+    "why": "Many inscriptions survive."
+   },
+   {
+    "q": "Capital of the Mauryan Empire",
+    "options": [
+     "Pataliputra",
+     "Hampi",
+     "Delhi",
+     "Agra"
+    ],
+    "answer": 0,
+    "why": "Near modern Patna."
+   },
+   {
+    "q": "Kautilya wrote the",
+    "options": [
+     "Arthashastra",
+     "Ramayana",
+     "Panchatantra",
+     "Vedas"
+    ],
+    "answer": 0,
+    "why": "A text on statecraft."
+   },
+   {
+    "q": "A famous Gupta ruler",
+    "options": [
+     "Samudragupta",
+     "Ashoka",
+     "Akbar",
+     "Shivaji"
+    ],
+    "answer": 0,
+    "why": "Known for conquests."
+   },
+   {
+    "q": "Aryabhata was a",
+    "options": [
+     "mathematician and astronomer",
+     "king",
+     "poet only",
+     "general"
+    ],
+    "answer": 0,
+    "why": "Gupta-era scholar."
+   },
+   {
+    "q": "Chola kings were known for",
+    "options": [
+     "a strong navy",
+     "no trade",
+     "no temples",
+     "no army"
+    ],
+    "answer": 0,
+    "why": "They expanded overseas."
+   },
+   {
+    "q": "Brihadeeswara temple was built by",
+    "options": [
+     "Rajaraja Chola",
+     "Ashoka",
+     "Harsha",
+     "Kanishka"
+    ],
+    "answer": 0,
+    "why": "At Thanjavur."
+   },
+   {
+    "q": "Guilds were associations of",
+    "options": [
+     "traders and artisans",
+     "kings",
+     "priests only",
+     "soldiers only"
+    ],
+    "answer": 0,
+    "why": "They organised crafts and trade."
+   },
+   {
+    "q": "Dhamma of Ashoka stressed",
+    "options": [
+     "non-violence and compassion",
+     "war",
+     "tax",
+     "conquest"
+    ],
+    "answer": 0,
+    "why": "After Kalinga."
+   },
+   {
+    "q": "Janapada means",
+    "options": [
+     "a territory of a clan",
+     "a ship",
+     "a coin",
+     "a book"
+    ],
+    "answer": 0,
+    "why": "Early settled region."
+   }
+  ]
+ },
+ "Social Science / Democracy": {
+  "notes": {
+   "dt": "Pillars of democracy",
+   "d": {
+    "t": "hub",
+    "x": [
+     "Democracy",
+     "Free elections",
+     "Rule of law",
+     "Rights & freedoms",
+     "Independent judiciary"
+    ]
+   },
+   "s": [
+    [
+     "Meaning",
+     [
+      "Government by the people, through elected representatives.",
+      "Abraham Lincoln: of the people, by the people, for the people."
+     ]
+    ],
+    [
+     "Features",
+     [
+      "Regular free and fair elections, universal adult franchise.",
+      "Equality before law, fundamental rights, accountable government.",
+      "Opposition and free press."
+     ]
+    ],
+    [
+     "India",
+     [
+      "Largest democracy; Constitution came into force 26 Jan 1950.",
+      "Parliamentary system with federal structure.",
+      "Dictatorship concentrates power; democracy shares it."
+     ]
+    ]
+   ],
+   "k": [
+    "People are the source of power.",
+    "Rights and rule of law protect citizens.",
+    "India is a parliamentary democracy."
+   ],
+   "x": [
+    "Dr B. R. Ambedkar chaired the Drafting Committee.",
+    "The Preamble begins with 'We, the People of India'.",
+    "India's is among the longest written Constitutions in the world."
+   ],
+   "f": "Democracy comes from Greek: demos (people) and kratos (rule)."
+  },
+  "qs": [
+   {
+    "q": "In democracy, power rests with",
+    "options": [
+     "the people",
+     "one ruler",
+     "army",
+     "one family"
+    ],
+    "answer": 0,
+    "why": "People choose rulers."
+   },
+   {
+    "q": "Indian Constitution came into effect in",
+    "options": [
+     "1950",
+     "1947",
+     "1935",
+     "1952"
+    ],
+    "answer": 0,
+    "why": "26 January 1950."
+   },
+   {
+    "q": "A feature of democracy",
+    "options": [
+     "free elections",
+     "no opposition",
+     "censorship",
+     "hereditary rule"
+    ],
+    "answer": 0,
+    "why": "Citizens choose leaders."
+   },
+   {
+    "q": "Equality before law means",
+    "options": [
+     "all are treated alike",
+     "rich are exempt",
+     "only officials are equal",
+     "no courts"
+    ],
+    "answer": 0,
+    "why": "Law applies to everyone."
+   },
+   {
+    "q": "Direct opposite of democracy",
+    "options": [
+     "dictatorship",
+     "republic",
+     "federation",
+     "election"
+    ],
+    "answer": 0,
+    "why": "Power held by one person."
+   },
+   {
+    "q": "Rule by one person with full power is",
+    "options": [
+     "dictatorship",
+     "democracy",
+     "republic",
+     "federation"
+    ],
+    "answer": 0,
+    "why": "Power not shared."
+   },
+   {
+    "q": "Parliament in India has",
+    "options": [
+     "Lok Sabha and Rajya Sabha",
+     "only one house",
+     "three houses",
+     "no house"
+    ],
+    "answer": 0,
+    "why": "Two houses."
+   },
+   {
+    "q": "A republic's head of state is",
+    "options": [
+     "elected",
+     "hereditary",
+     "a king",
+     "a god"
+    ],
+    "answer": 0,
+    "why": "Not born into office."
+   },
+   {
+    "q": "Fundamental rights are protected by",
+    "options": [
+     "the Constitution",
+     "a rumour",
+     "a club",
+     "a shop"
+    ],
+    "answer": 0,
+    "why": "They are guaranteed."
+   },
+   {
+    "q": "Head of India's government is the",
+    "options": [
+     "Prime Minister",
+     "Chief Justice",
+     "Speaker",
+     "Governor"
+    ],
+    "answer": 0,
+    "why": "Leads the Council of Ministers."
+   },
+   {
+    "q": "Federalism means",
+    "options": [
+     "power shared between centre and states",
+     "power with one person",
+     "no states",
+     "no laws"
+    ],
+    "answer": 0,
+    "why": "Division of power."
+   },
+   {
+    "q": "In democracy the opposition",
+    "options": [
+     "questions the government",
+     "is banned",
+     "rules",
+     "is silent"
+    ],
+    "answer": 0,
+    "why": "It holds government accountable."
+   },
+   {
+    "q": "Free press helps democracy by",
+    "options": [
+     "informing citizens",
+     "hiding facts",
+     "ending votes",
+     "closing courts"
+    ],
+    "answer": 0,
+    "why": "Citizens need information."
+   },
+   {
+    "q": "Majority rule must respect",
+    "options": [
+     "minority rights",
+     "only the rich",
+     "only the strong",
+     "no one"
+    ],
+    "answer": 0,
+    "why": "Democracy protects all."
+   },
+   {
+    "q": "Constitution is the",
+    "options": [
+     "supreme law of the land",
+     "a holiday",
+     "a newspaper",
+     "a tax"
+    ],
+    "answer": 0,
+    "why": "All laws follow it."
+   }
+  ]
+ },
+ "Social Science / Elections": {
+  "notes": {
+   "dt": "How an election works",
+   "d": {
+    "t": "flow",
+    "x": [
+     "Announcement of dates",
+     "Nomination",
+     "Campaign",
+     "Voting (EVM)",
+     "Counting",
+     "Result"
+    ]
+   },
+   "s": [
+    [
+     "Why elections",
+     [
+      "People choose representatives; governments can be changed peacefully."
+     ]
+    ],
+    [
+     "Indian system",
+     [
+      "Election Commission of India conducts free and fair elections.",
+      "Voting age 18; one person, one vote (universal adult franchise).",
+      "Constituencies; Lok Sabha has 543 elected seats.",
+      "Secret ballot using EVM and VVPAT."
+     ]
+    ],
+    [
+     "Fairness",
+     [
+      "Model Code of Conduct during elections.",
+      "Majority needed to form government; coalition if no single majority."
+     ]
+    ]
+   ],
+   "k": [
+    "Voting age is 18.",
+    "The Election Commission is independent.",
+    "Secret ballot keeps choice free."
+   ],
+   "x": [
+    "NOTA lets a voter reject all candidates.",
+    "Rajya Sabha members are elected by MLAs, not directly by voters.",
+    "A Chief Election Commissioner heads the Election Commission."
+   ],
+   "f": "Sukumar Sen was India's first Chief Election Commissioner."
+  },
+  "qs": [
+   {
+    "q": "Minimum voting age in India",
+    "options": [
+     "18",
+     "21",
+     "16",
+     "25"
+    ],
+    "answer": 0,
+    "why": "Fixed at 18."
+   },
+   {
+    "q": "Who conducts elections?",
+    "options": [
+     "Election Commission",
+     "Supreme Court",
+     "President only",
+     "Army"
+    ],
+    "answer": 0,
+    "why": "An independent body."
+   },
+   {
+    "q": "EVM stands for",
+    "options": [
+     "Electronic Voting Machine",
+     "Easy Vote Method",
+     "Election Voting Medium",
+     "Electric Vote Meter"
+    ],
+    "answer": 0,
+    "why": "It records votes."
+   },
+   {
+    "q": "An area electing one representative",
+    "options": [
+     "constituency",
+     "state",
+     "ward only",
+     "district court"
+    ],
+    "answer": 0,
+    "why": "Each seat has a constituency."
+   },
+   {
+    "q": "Elected Lok Sabha seats",
+    "options": [
+     "543",
+     "245",
+     "100",
+     "600"
+    ],
+    "answer": 0,
+    "why": "Elected from constituencies."
+   },
+   {
+    "q": "Voting age was lowered to 18 in",
+    "options": [
+     "1989",
+     "1950",
+     "1975",
+     "2005"
+    ],
+    "answer": 0,
+    "why": "61st Amendment."
+   },
+   {
+    "q": "Mark that shows a person has voted is",
+    "options": [
+     "indelible ink",
+     "stamp of court",
+     "signature of MP",
+     "seal"
+    ],
+    "answer": 0,
+    "why": "Prevents double voting."
+   },
+   {
+    "q": "Candidates file",
+    "options": [
+     "nominations",
+     "tax returns",
+     "petitions",
+     "FIRs"
+    ],
+    "answer": 0,
+    "why": "To contest elections."
+   },
+   {
+    "q": "Rules parties must follow during elections",
+    "options": [
+     "Model Code of Conduct",
+     "Budget",
+     "Penal Code",
+     "Civil Code"
+    ],
+    "answer": 0,
+    "why": "Keeps elections fair."
+   },
+   {
+    "q": "Party with most seats usually forms the",
+    "options": [
+     "government",
+     "court",
+     "bank",
+     "commission"
+    ],
+    "answer": 0,
+    "why": "Needs a majority."
+   },
+   {
+    "q": "A reserved constituency is for",
+    "options": [
+     "SC or ST candidates",
+     "only women",
+     "only the rich",
+     "only parties"
+    ],
+    "answer": 0,
+    "why": "Ensures representation."
+   },
+   {
+    "q": "VVPAT slip lets voters",
+    "options": [
+     "verify their vote",
+     "pay tax",
+     "vote twice",
+     "change result"
+    ],
+    "answer": 0,
+    "why": "Paper trail."
+   },
+   {
+    "q": "Lok Sabha term is",
+    "options": [
+     "5 years",
+     "3 years",
+     "10 years",
+     "7 years"
+    ],
+    "answer": 0,
+    "why": "Unless dissolved earlier."
+   },
+   {
+    "q": "Voters list is called",
+    "options": [
+     "electoral roll",
+     "budget",
+     "gazette",
+     "census"
+    ],
+    "answer": 0,
+    "why": "Names of eligible voters."
+   },
+   {
+    "q": "Bribing voters is",
+    "options": [
+     "illegal",
+     "allowed",
+     "encouraged",
+     "a duty"
+    ],
+    "answer": 0,
+    "why": "Violates fair election."
+   }
+  ]
+ },
+ "Social Science / Building Blocks in Economics: The Problem of Choice": {
+  "notes": {
+   "dt": "Production possibility: trade-off",
+   "d": {
+    "t": "ppc"
+   },
+   "s": [
+    [
+     "Scarcity",
+     [
+      "Resources are limited but wants are unlimited, so we must choose."
+     ]
+    ],
+    [
+     "Opportunity cost",
+     [
+      "Value of the next best option given up.",
+      "Example: studying 2 hours instead of playing means play is the cost."
+     ]
+    ],
+    [
+     "Economic questions",
+     [
+      "What to produce? How to produce? For whom to produce?"
+     ]
+    ],
+    [
+     "Production possibility curve",
+     [
+      "Shows maximum combinations of two goods with given resources.",
+      "Moving along the curve means more of one, less of the other."
+     ]
+    ]
+   ],
+   "k": [
+    "Scarcity forces choice.",
+    "Every choice has an opportunity cost.",
+    "Resources: land, labour, capital, enterprise."
+   ],
+   "x": [
+    "Needs are essential; wants are extra.",
+    "Land earns rent, labour wages, capital interest, enterprise profit.",
+    "Goods are things; services are actions like teaching."
+   ],
+   "f": "Economics comes from the Greek oikonomia, meaning household management."
+  },
+  "qs": [
+   {
+    "q": "Opportunity cost is",
+    "options": [
+     "next best option given up",
+     "money spent",
+     "total cost",
+     "profit"
+    ],
+    "answer": 0,
+    "why": "The cost of a choice."
+   },
+   {
+    "q": "Scarcity means",
+    "options": [
+     "limited resources vs many wants",
+     "too much food",
+     "no wants",
+     "free goods"
+    ],
+    "answer": 0,
+    "why": "Cause of choice."
+   },
+   {
+    "q": "Which is a basic economic question?",
+    "options": [
+     "What to produce?",
+     "Who is tallest?",
+     "Where is Delhi?",
+     "When is Diwali?"
+    ],
+    "answer": 0,
+    "why": "Part of the central problems."
+   },
+   {
+    "q": "PPC shows",
+    "options": [
+     "trade-off between two goods",
+     "price of one good",
+     "tax rates",
+     "weather"
+    ],
+    "answer": 0,
+    "why": "Gain one, lose another."
+   },
+   {
+    "q": "Factors of production include",
+    "options": [
+     "land and labour",
+     "only money",
+     "only goods",
+     "only tax"
+    ],
+    "answer": 0,
+    "why": "Land, labour, capital, enterprise."
+   },
+   {
+    "q": "Wants of people are",
+    "options": [
+     "unlimited",
+     "limited",
+     "zero",
+     "fixed"
+    ],
+    "answer": 0,
+    "why": "That causes the choice problem."
+   },
+   {
+    "q": "Producing goods using resources is",
+    "options": [
+     "production",
+     "consumption",
+     "saving",
+     "taxation"
+    ],
+    "answer": 0,
+    "why": "Making goods and services."
+   },
+   {
+    "q": "Using goods to satisfy wants is",
+    "options": [
+     "consumption",
+     "production",
+     "exchange",
+     "scarcity"
+    ],
+    "answer": 0,
+    "why": "End use."
+   },
+   {
+    "q": "Which is a service?",
+    "options": [
+     "Teaching",
+     "Wheat",
+     "Shoes",
+     "Chair"
+    ],
+    "answer": 0,
+    "why": "Not a physical good."
+   },
+   {
+    "q": "Money spent on a school trip has opportunity cost of",
+    "options": [
+     "the next best use of money",
+     "nothing",
+     "tax",
+     "profit"
+    ],
+    "answer": 0,
+    "why": "Alternative given up."
+   },
+   {
+    "q": "Capital means",
+    "options": [
+     "machines and tools",
+     "only land",
+     "only labour",
+     "wants"
+    ],
+    "answer": 0,
+    "why": "Man-made inputs."
+   },
+   {
+    "q": "Labour is",
+    "options": [
+     "human effort in production",
+     "a machine",
+     "land",
+     "money"
+    ],
+    "answer": 0,
+    "why": "Mental or physical work."
+   },
+   {
+    "q": "A point inside PPC shows",
+    "options": [
+     "unused resources",
+     "maximum output",
+     "impossible output",
+     "profit"
+    ],
+    "answer": 0,
+    "why": "Not fully utilised."
+   },
+   {
+    "q": "Economy answers 'for whom to produce' means",
+    "options": [
+     "who gets the goods",
+     "what colour",
+     "how long",
+     "where weather"
+    ],
+    "answer": 0,
+    "why": "Distribution."
+   },
+   {
+    "q": "Entrepreneur combines",
+    "options": [
+     "land, labour, capital",
+     "only labour",
+     "only gifts",
+     "only taxes"
+    ],
+    "answer": 0,
+    "why": "Organises production."
+   }
+  ]
+ },
+ "Social Science / The Price Puzzle: What Drives the Market": {
+  "notes": {
+   "dt": "Demand and supply",
+   "d": {
+    "t": "sd"
+   },
+   "s": [
+    [
+     "Demand",
+     [
+      "Quantity buyers want at a price. Law of demand: price up, demand down.",
+      "Other factors: income, tastes, price of related goods."
+     ]
+    ],
+    [
+     "Supply",
+     [
+      "Quantity sellers offer. Law of supply: price up, supply up."
+     ]
+    ],
+    [
+     "Market price",
+     [
+      "Equilibrium price: where demand equals supply.",
+      "Excess demand pushes price up; excess supply pushes it down."
+     ]
+    ],
+    [
+     "Real life",
+     [
+      "Changes in weather, festivals or costs shift prices (e.g. onions, vegetables)."
+     ]
+    ]
+   ],
+   "k": [
+    "Price is set by demand and supply together.",
+    "Equilibrium = demand equals supply.",
+    "Shortage raises price; surplus lowers it."
+   ],
+   "x": [
+    "A price change moves us along the curve; income or taste changes shift the curve.",
+    "MSP is a minimum price for farmers' crops.",
+    "Monopoly: one seller; competition: many sellers."
+   ],
+   "f": "Tomato and onion prices swing sharply because supply depends on weather."
+  },
+  "qs": [
+   {
+    "q": "Law of demand: if price rises, demand",
+    "options": [
+     "falls",
+     "rises",
+     "stays same",
+     "doubles"
+    ],
+    "answer": 0,
+    "why": "Inverse relation."
+   },
+   {
+    "q": "Equilibrium price is where",
+    "options": [
+     "demand equals supply",
+     "price is zero",
+     "supply is zero",
+     "tax is high"
+    ],
+    "answer": 0,
+    "why": "Market clears."
+   },
+   {
+    "q": "Law of supply: higher price means",
+    "options": [
+     "more supply",
+     "less supply",
+     "no supply",
+     "less production"
+    ],
+    "answer": 0,
+    "why": "Sellers gain more."
+   },
+   {
+    "q": "Excess demand tends to",
+    "options": [
+     "raise price",
+     "lower price",
+     "remove market",
+     "stop demand"
+    ],
+    "answer": 0,
+    "why": "Shortage pushes price up."
+   },
+   {
+    "q": "Bad harvest usually makes vegetable prices",
+    "options": [
+     "rise",
+     "fall",
+     "vanish",
+     "stay zero"
+    ],
+    "answer": 0,
+    "why": "Supply falls."
+   },
+   {
+    "q": "Market is a place where",
+    "options": [
+     "buyers and sellers meet",
+     "only banks",
+     "only schools",
+     "only farms"
+    ],
+    "answer": 0,
+    "why": "Exchange takes place."
+   },
+   {
+    "q": "Rise in income usually",
+    "options": [
+     "raises demand for normal goods",
+     "cuts all demand",
+     "ends supply",
+     "stops prices"
+    ],
+    "answer": 0,
+    "why": "Buyers can afford more."
+   },
+   {
+    "q": "Demand curve slopes",
+    "options": [
+     "downward",
+     "upward",
+     "flat",
+     "circular"
+    ],
+    "answer": 0,
+    "why": "Price up, demand down."
+   },
+   {
+    "q": "Supply curve slopes",
+    "options": [
+     "upward",
+     "downward",
+     "vertical only",
+     "circular"
+    ],
+    "answer": 0,
+    "why": "Price up, supply up."
+   },
+   {
+    "q": "If supply exceeds demand, price tends to",
+    "options": [
+     "fall",
+     "rise",
+     "stay frozen",
+     "vanish"
+    ],
+    "answer": 0,
+    "why": "Surplus pushes it down."
+   },
+   {
+    "q": "Substitute of tea",
+    "options": [
+     "coffee",
+     "sugar",
+     "milk",
+     "cup"
+    ],
+    "answer": 0,
+    "why": "Can replace it."
+   },
+   {
+    "q": "Festival season often raises demand for",
+    "options": [
+     "sweets and clothes",
+     "nothing",
+     "only fuel",
+     "only stones"
+    ],
+    "answer": 0,
+    "why": "Buyers want more."
+   },
+   {
+    "q": "Production cost rises, supply tends to",
+    "options": [
+     "fall",
+     "rise",
+     "double",
+     "stay zero"
+    ],
+    "answer": 0,
+    "why": "Sellers offer less."
+   },
+   {
+    "q": "Price set by government below equilibrium may cause",
+    "options": [
+     "shortage",
+     "surplus",
+     "no demand",
+     "no supply"
+    ],
+    "answer": 0,
+    "why": "Demand exceeds supply."
+   },
+   {
+    "q": "Competition among sellers usually",
+    "options": [
+     "lowers prices",
+     "raises tax",
+     "stops trade",
+     "bans buyers"
+    ],
+    "answer": 0,
+    "why": "Sellers attract buyers."
+   }
+  ]
+ },
+ "Social Science / Oceans and Life": {
+  "notes": {
+   "dt": "Ocean floor and life",
+   "d": {
+    "t": "layers",
+    "x": [
+     "Ocean surface: sunlight, plankton",
+     "Continental shelf (fishing)",
+     "Continental slope",
+     "Deep ocean plain, trenches"
+    ]
+   },
+   "s": [
+    [
+     "Oceans",
+     [
+      "Five oceans: Pacific, Atlantic, Indian, Southern, Arctic. Pacific is largest.",
+      "Relief: continental shelf, slope, deep sea plain, trenches (Mariana deepest)."
+     ]
+    ],
+    [
+     "Movements",
+     [
+      "Waves: wind-driven.",
+      "Tides: pull of Moon and Sun; spring and neap tides.",
+      "Currents: warm and cold streams affect climate and fishing."
+     ]
+    ],
+    [
+     "Ocean resources",
+     [
+      "Fish, salt, oil and gas, minerals, tourism, trade routes.",
+      "Coral reefs and mangroves protect coasts and hold biodiversity.",
+      "Threats: overfishing, plastic pollution, warming."
+     ]
+    ]
+   ],
+   "k": [
+    "Continental shelves are rich fishing grounds.",
+    "Currents influence climate.",
+    "Protect oceans from pollution."
+   ],
+   "x": [
+    "Oceans cover about 71% of the Earth.",
+    "Average salinity is about 35 parts per thousand.",
+    "Labrador is a cold current; Kuroshio is warm.",
+    "Oceans absorb large amounts of heat and carbon dioxide."
+   ],
+   "f": "Challenger Deep in the Mariana Trench is nearly 11 km deep."
+  },
+  "qs": [
+   {
+    "q": "Largest ocean",
+    "options": [
+     "Pacific",
+     "Atlantic",
+     "Indian",
+     "Arctic"
+    ],
+    "answer": 0,
+    "why": "Pacific covers most area."
+   },
+   {
+    "q": "Tides are mainly caused by",
+    "options": [
+     "Moon's pull",
+     "wind",
+     "fish",
+     "volcano"
+    ],
+    "answer": 0,
+    "why": "Moon and Sun gravity."
+   },
+   {
+    "q": "Shallow area near coast",
+    "options": [
+     "continental shelf",
+     "trench",
+     "ridge",
+     "abyss"
+    ],
+    "answer": 0,
+    "why": "Rich in fish."
+   },
+   {
+    "q": "Deepest trench region",
+    "options": [
+     "Mariana",
+     "Himalaya",
+     "Sahara",
+     "Deccan"
+    ],
+    "answer": 0,
+    "why": "Mariana Trench."
+   },
+   {
+    "q": "A threat to ocean life",
+    "options": [
+     "plastic pollution",
+     "mangroves",
+     "coral reefs",
+     "rain"
+    ],
+    "answer": 0,
+    "why": "Waste harms marine life."
+   },
+   {
+    "q": "Ocean currents that are warm come from",
+    "options": [
+     "near equator",
+     "poles",
+     "mountains",
+     "deserts"
+    ],
+    "answer": 0,
+    "why": "They carry heat."
+   },
+   {
+    "q": "Gulf Stream is a",
+    "options": [
+     "warm current",
+     "cold current",
+     "tide",
+     "wave"
+    ],
+    "answer": 0,
+    "why": "In the Atlantic."
+   },
+   {
+    "q": "High tide occurs due to",
+    "options": [
+     "Moon and Sun's gravity",
+     "wind alone",
+     "fish",
+     "volcano"
+    ],
+    "answer": 0,
+    "why": "Pull on water."
+   },
+   {
+    "q": "Highest tides occur on",
+    "options": [
+     "full and new moon days",
+     "never",
+     "only winter",
+     "only rain days"
+    ],
+    "answer": 0,
+    "why": "Spring tides."
+   },
+   {
+    "q": "Mangroves grow in",
+    "options": [
+     "coastal saline water",
+     "deserts",
+     "snow",
+     "mountains"
+    ],
+    "answer": 0,
+    "why": "Salt-tolerant."
+   },
+   {
+    "q": "Tsunami is caused mostly by",
+    "options": [
+     "undersea earthquakes",
+     "tides",
+     "fish",
+     "clouds"
+    ],
+    "answer": 0,
+    "why": "Sudden displacement of water."
+   },
+   {
+    "q": "Plankton are",
+    "options": [
+     "tiny floating organisms",
+     "big whales",
+     "rocks",
+     "ships"
+    ],
+    "answer": 0,
+    "why": "Base of marine food chain."
+   },
+   {
+    "q": "Coral reefs are built by",
+    "options": [
+     "coral polyps",
+     "sharks",
+     "algae only",
+     "plastics"
+    ],
+    "answer": 0,
+    "why": "Tiny animals."
+   },
+   {
+    "q": "Salinity means",
+    "options": [
+     "salt content of water",
+     "depth",
+     "speed",
+     "colour"
+    ],
+    "answer": 0,
+    "why": "Salt per 1000 g."
+   },
+   {
+    "q": "Overfishing leads to",
+    "options": [
+     "fall in fish stock",
+     "more fish",
+     "clean water",
+     "less trade"
+    ],
+    "answer": 0,
+    "why": "Over-harvesting."
+   }
+  ]
+ },
+ "Social Science / Life on Earth": {
+  "notes": {
+   "dt": "Food chain",
+   "d": {
+    "t": "flow",
+    "x": [
+     "Sun",
+     "Producers (plants)",
+     "Herbivores",
+     "Carnivores",
+     "Decomposers"
+    ]
+   },
+   "s": [
+    [
+     "Biosphere",
+     [
+      "Zone of life where land, water and air meet.",
+      "Ecosystem: living and non-living things interacting."
+     ]
+    ],
+    [
+     "Energy flow",
+     [
+      "Producers make food by photosynthesis; consumers eat; decomposers recycle.",
+      "Food web links many food chains."
+     ]
+    ],
+    [
+     "Biodiversity and biomes",
+     [
+      "Variety of life; rich in tropical rainforests.",
+      "Biomes: forest, grassland, desert, tundra, aquatic."
+     ]
+    ],
+    [
+     "Conservation",
+     [
+      "Protect habitats, stop pollution, national parks, sustainable use."
+     ]
+    ]
+   ],
+   "k": [
+    "Sun is the main energy source.",
+    "Producers start every food chain.",
+    "Biodiversity needs protection."
+   ],
+   "x": [
+    "Biosphere is where land, water and air support life.",
+    "India is a megadiversity country.",
+    "Hotspots include the Western Ghats and the Himalaya."
+   ],
+   "f": "Project Tiger began in India in 1973."
+  },
+  "qs": [
+   {
+    "q": "Producers are",
+    "options": [
+     "green plants",
+     "lions",
+     "fungi",
+     "humans"
+    ],
+    "answer": 0,
+    "why": "They make food."
+   },
+   {
+    "q": "Decomposers",
+    "options": [
+     "recycle nutrients",
+     "make sunlight",
+     "hunt prey",
+     "drink water"
+    ],
+    "answer": 0,
+    "why": "Break down dead matter."
+   },
+   {
+    "q": "Zone where life exists",
+    "options": [
+     "biosphere",
+     "lithosphere only",
+     "core",
+     "exosphere"
+    ],
+    "answer": 0,
+    "why": "Part of Earth with life."
+   },
+   {
+    "q": "Main source of energy",
+    "options": [
+     "Sun",
+     "Moon",
+     "wind",
+     "rocks"
+    ],
+    "answer": 0,
+    "why": "Drives photosynthesis."
+   },
+   {
+    "q": "Rich in biodiversity",
+    "options": [
+     "tropical rainforest",
+     "desert",
+     "tundra",
+     "ice cap"
+    ],
+    "answer": 0,
+    "why": "Warm and wet."
+   },
+   {
+    "q": "Plants and animals together form",
+    "options": [
+     "biotic components",
+     "abiotic",
+     "minerals",
+     "gases"
+    ],
+    "answer": 0,
+    "why": "Living parts."
+   },
+   {
+    "q": "Soil, water and air are",
+    "options": [
+     "abiotic",
+     "biotic",
+     "producers",
+     "consumers"
+    ],
+    "answer": 0,
+    "why": "Non-living."
+   },
+   {
+    "q": "An animal that eats plants is a",
+    "options": [
+     "herbivore",
+     "carnivore",
+     "producer",
+     "decomposer"
+    ],
+    "answer": 0,
+    "why": "Plant eater."
+   },
+   {
+    "q": "A tiger is a",
+    "options": [
+     "carnivore",
+     "herbivore",
+     "producer",
+     "decomposer"
+    ],
+    "answer": 0,
+    "why": "Eats meat."
+   },
+   {
+    "q": "Cutting forests is",
+    "options": [
+     "deforestation",
+     "afforestation",
+     "irrigation",
+     "recycling"
+    ],
+    "answer": 0,
+    "why": "Reduces habitats."
+   },
+   {
+    "q": "Planting trees is",
+    "options": [
+     "afforestation",
+     "erosion",
+     "mining",
+     "pollution"
+    ],
+    "answer": 0,
+    "why": "Restores cover."
+   },
+   {
+    "q": "Tundra is very",
+    "options": [
+     "cold",
+     "hot",
+     "wet",
+     "dense forest"
+    ],
+    "answer": 0,
+    "why": "Near the poles."
+   },
+   {
+    "q": "Extinct means",
+    "options": [
+     "no longer exists",
+     "rare",
+     "common",
+     "hidden"
+    ],
+    "answer": 0,
+    "why": "Species lost forever."
+   },
+   {
+    "q": "National parks protect",
+    "options": [
+     "wildlife",
+     "factories",
+     "ports",
+     "mines"
+    ],
+    "answer": 0,
+    "why": "Conservation areas."
+   },
+   {
+    "q": "Food web is",
+    "options": [
+     "many linked food chains",
+     "one chain",
+     "a plant",
+     "a river"
+    ],
+    "answer": 0,
+    "why": "Network of feeding."
+   }
+  ]
+ },
+ "Social Science / Resistance and Resilience (1000–1700 CE)": {
+  "notes": {
+   "dt": "Timeline 1000–1700 CE",
+   "d": {
+    "t": "flow",
+    "x": [
+     "Delhi Sultanate",
+     "Vijayanagara Empire",
+     "Bhakti & Sufi movements",
+     "Mughal Empire",
+     "Regional resistance"
+    ]
+   },
+   "s": [
+    [
+     "Political change",
+     [
+      "Delhi Sultanate (1206–1526): Turkish rulers; Razia Sultan was a ruler.",
+      "Vijayanagara (1336) in the south: trade, temples, Hampi.",
+      "Mughals from 1526 (Babur, Akbar, Shah Jahan)."
+     ]
+    ],
+    [
+     "Resistance",
+     [
+      "Rani Durgavati, Rajputs such as Maharana Pratap, Ahoms (Lachit Borphukan), Marathas (Shivaji), Sikhs.",
+      "Resistance meant defending land, faith and autonomy."
+     ]
+    ],
+    [
+     "Resilience in society",
+     [
+      "Bhakti saints (Kabir, Mirabai, Guru Nanak) and Sufis spread unity.",
+      "Trade, crafts and regional languages grew."
+     ]
+    ]
+   ],
+   "k": [
+    "Resistance came from many regions.",
+    "Bhakti and Sufi thought promoted harmony.",
+    "Hampi was the Vijayanagara capital."
+   ],
+   "x": [
+    "Ibn Battuta visited India in the 14th century.",
+    "Guru Gobind Singh founded the Khalsa in 1699.",
+    "The Ahoms ruled Assam for about 600 years."
+   ],
+   "f": "Hampi is a UNESCO World Heritage Site."
+  },
+  "qs": [
+   {
+    "q": "Capital of Vijayanagara Empire",
+    "options": [
+     "Hampi",
+     "Delhi",
+     "Agra",
+     "Patna"
+    ],
+    "answer": 0,
+    "why": "Hampi has its ruins."
+   },
+   {
+    "q": "First Mughal emperor",
+    "options": [
+     "Babur",
+     "Akbar",
+     "Humayun",
+     "Shah Jahan"
+    ],
+    "answer": 0,
+    "why": "Began in 1526."
+   },
+   {
+    "q": "Ahom general known for resistance",
+    "options": [
+     "Lachit Borphukan",
+     "Tipu",
+     "Akbar",
+     "Birbal"
+    ],
+    "answer": 0,
+    "why": "Won Saraighat."
+   },
+   {
+    "q": "Kabir and Mirabai belong to",
+    "options": [
+     "Bhakti movement",
+     "Mughal court",
+     "Delhi Sultanate army",
+     "Harappan age"
+    ],
+    "answer": 0,
+    "why": "Devotional poets."
+   },
+   {
+    "q": "Shivaji founded",
+    "options": [
+     "Maratha power",
+     "Mughal rule",
+     "Gupta rule",
+     "Chola rule"
+    ],
+    "answer": 0,
+    "why": "Maratha kingdom."
+   },
+   {
+    "q": "Razia Sultan ruled the",
+    "options": [
+     "Delhi Sultanate",
+     "Mughals",
+     "Cholas",
+     "Marathas"
+    ],
+    "answer": 0,
+    "why": "First woman ruler of Delhi."
+   },
+   {
+    "q": "Battle of Panipat 1526 was won by",
+    "options": [
+     "Babur",
+     "Akbar",
+     "Shivaji",
+     "Humayun"
+    ],
+    "answer": 0,
+    "why": "Mughal rule began."
+   },
+   {
+    "q": "Akbar followed policy of",
+    "options": [
+     "religious tolerance",
+     "war only",
+     "isolation",
+     "tax only"
+    ],
+    "answer": 0,
+    "why": "Sulh-i-kul."
+   },
+   {
+    "q": "Guru Nanak founded",
+    "options": [
+     "Sikhism",
+     "Jainism",
+     "Buddhism",
+     "Islam"
+    ],
+    "answer": 0,
+    "why": "Teaching equality."
+   },
+   {
+    "q": "Maharana Pratap fought at",
+    "options": [
+     "Haldighati",
+     "Plassey",
+     "Buxar",
+     "Panipat 1761"
+    ],
+    "answer": 0,
+    "why": "1576 battle."
+   },
+   {
+    "q": "Shah Jahan built the",
+    "options": [
+     "Taj Mahal",
+     "Qutub Minar",
+     "Hampi",
+     "Konark"
+    ],
+    "answer": 0,
+    "why": "In Agra."
+   },
+   {
+    "q": "Rani Durgavati resisted",
+    "options": [
+     "Mughal forces",
+     "Cholas",
+     "Guptas",
+     "Mauryas"
+    ],
+    "answer": 0,
+    "why": "Ruler of Gondwana."
+   },
+   {
+    "q": "Sufis preached",
+    "options": [
+     "love and devotion",
+     "war",
+     "hatred",
+     "taxes"
+    ],
+    "answer": 0,
+    "why": "Unity and compassion."
+   },
+   {
+    "q": "Shivaji was crowned in",
+    "options": [
+     "1674",
+     "1526",
+     "1857",
+     "1000"
+    ],
+    "answer": 0,
+    "why": "Chhatrapati at Raigad."
+   },
+   {
+    "q": "Krishnadevaraya ruled",
+    "options": [
+     "Vijayanagara",
+     "Delhi",
+     "Bengal",
+     "Punjab"
+    ],
+    "answer": 0,
+    "why": "Greatest Vijayanagara king."
+   }
+  ]
+ },
+ "Social Science / Governance and Public Policy": {
+  "notes": {
+   "dt": "Policy cycle",
+   "d": {
+    "t": "cycle",
+    "x": [
+     "Identify problem",
+     "Make policy",
+     "Implement",
+     "Evaluate",
+     "Improve"
+    ]
+   },
+   "s": [
+    [
+     "Governance",
+     [
+      "How a country is run: laws, institutions, services.",
+      "Three organs: Legislature (makes laws), Executive (implements), Judiciary (interprets)."
+     ]
+    ],
+    [
+     "Public policy",
+     [
+      "Government plans for public problems: health, education, roads, food security.",
+      "Examples: Midday Meal, MGNREGA, Right to Education."
+     ]
+    ],
+    [
+     "Levels",
+     [
+      "Union, State and Local government (panchayats, municipalities) share work.",
+      "Citizens take part through voting, RTI, grievances."
+     ]
+    ]
+   ],
+   "k": [
+    "Three organs share power.",
+    "Policies solve public problems.",
+    "Citizen participation improves governance."
+   ],
+   "x": [
+    "India has three tiers: Union, State and Local.",
+    "The 73rd and 74th Amendments strengthened panchayats and municipalities.",
+    "RTI Act came in 2005; Right to Education covers ages 6–14."
+   ],
+   "f": "Any citizen can file an RTI application for a small fee."
+  },
+  "qs": [
+   {
+    "q": "Which organ makes laws?",
+    "options": [
+     "Legislature",
+     "Judiciary",
+     "Executive",
+     "Police"
+    ],
+    "answer": 0,
+    "why": "Parliament makes laws."
+   },
+   {
+    "q": "Judiciary",
+    "options": [
+     "interprets laws",
+     "collects votes",
+     "makes budget",
+     "runs schools"
+    ],
+    "answer": 0,
+    "why": "Courts decide disputes."
+   },
+   {
+    "q": "Midday Meal is a",
+    "options": [
+     "public policy",
+     "private business",
+     "court case",
+     "tax"
+    ],
+    "answer": 0,
+    "why": "Supports school nutrition."
+   },
+   {
+    "q": "Panchayat is",
+    "options": [
+     "local government",
+     "army",
+     "court",
+     "bank"
+    ],
+    "answer": 0,
+    "why": "Village-level body."
+   },
+   {
+    "q": "RTI helps citizens",
+    "options": [
+     "get information",
+     "vote twice",
+     "pay less tax",
+     "avoid law"
+    ],
+    "answer": 0,
+    "why": "Right to Information."
+   },
+   {
+    "q": "Head of the state in India is the",
+    "options": [
+     "President",
+     "Prime Minister",
+     "Speaker",
+     "Governor"
+    ],
+    "answer": 0,
+    "why": "Nominal head."
+   },
+   {
+    "q": "Executive",
+    "options": [
+     "implements laws",
+     "makes laws",
+     "interprets laws",
+     "prints money"
+    ],
+    "answer": 0,
+    "why": "Runs administration."
+   },
+   {
+    "q": "Highest court in India",
+    "options": [
+     "Supreme Court",
+     "High Court",
+     "District Court",
+     "Lok Adalat"
+    ],
+    "answer": 0,
+    "why": "Apex court."
+   },
+   {
+    "q": "Budget is presented in",
+    "options": [
+     "Parliament",
+     "court",
+     "school",
+     "bank"
+    ],
+    "answer": 0,
+    "why": "Plans yearly income and spending."
+   },
+   {
+    "q": "Gram Sabha is the assembly of",
+    "options": [
+     "village voters",
+     "MPs",
+     "judges",
+     "ministers"
+    ],
+    "answer": 0,
+    "why": "Basic democratic unit."
+   },
+   {
+    "q": "Public policy aims at",
+    "options": [
+     "public welfare",
+     "private profit only",
+     "war",
+     "secrecy"
+    ],
+    "answer": 0,
+    "why": "Solve public problems."
+   },
+   {
+    "q": "Taxes fund",
+    "options": [
+     "government services",
+     "private parties",
+     "no one",
+     "banks only"
+    ],
+    "answer": 0,
+    "why": "Roads, schools, health."
+   },
+   {
+    "q": "Policy evaluation checks",
+    "options": [
+     "whether policy worked",
+     "tax slabs",
+     "festival dates",
+     "maps"
+    ],
+    "answer": 0,
+    "why": "Improve next steps."
+   },
+   {
+    "q": "MGNREGA gives",
+    "options": [
+     "rural employment",
+     "school books",
+     "free cars",
+     "loans only"
+    ],
+    "answer": 0,
+    "why": "100 days work."
+   },
+   {
+    "q": "Good governance is",
+    "options": [
+     "transparent and accountable",
+     "secret",
+     "corrupt",
+     "slow only"
+    ],
+    "answer": 0,
+    "why": "Citizens can question."
+   }
+  ]
+ },
+ "Social Science / Managing Your Personal Finances": {
+  "notes": {
+   "dt": "Money plan",
+   "d": {
+    "t": "flow",
+    "x": [
+     "Income",
+     "Needs first",
+     "Save",
+     "Invest wisely",
+     "Insure & protect"
+    ]
+   },
+   "s": [
+    [
+     "Basics",
+     [
+      "Income, expenses, savings. Budget = plan of income and spending.",
+      "Save first, then spend."
+     ]
+    ],
+    [
+     "Banking",
+     [
+      "Savings account earns interest; loans charge interest.",
+      "Simple interest = P × R × T / 100.",
+      "UPI and cards are digital payments; protect PIN and OTP."
+     ]
+    ],
+    [
+     "Safety",
+     [
+      "Insurance protects against loss.",
+      "Avoid frauds and unneeded debt; keep emergency fund."
+     ]
+    ]
+   ],
+   "k": [
+    "Budget before spending.",
+    "Interest is the price of money.",
+    "Never share OTP or PIN."
+   ],
+   "x": [
+    "50-30-20 rule: needs, wants, savings.",
+    "RBI regulates banks in India.",
+    "Never accept a UPI 'collect' request from a stranger."
+   ],
+   "f": "Rule of 72: divide 72 by the interest rate to estimate years to double money."
+  },
+  "qs": [
+   {
+    "q": "A budget is a",
+    "options": [
+     "plan of income and spending",
+     "bank loan",
+     "tax",
+     "price"
+    ],
+    "answer": 0,
+    "why": "Helps control money."
+   },
+   {
+    "q": "Money earned on savings is",
+    "options": [
+     "interest",
+     "loss",
+     "tax",
+     "debt"
+    ],
+    "answer": 0,
+    "why": "Bank pays interest."
+   },
+   {
+    "q": "Simple interest on ₹1000, 10%, 2 years",
+    "options": [
+     "₹200",
+     "₹100",
+     "₹300",
+     "₹20"
+    ],
+    "answer": 0,
+    "why": "1000×10×2/100."
+   },
+   {
+    "q": "Never share your",
+    "options": [
+     "OTP",
+     "name only",
+     "school",
+     "favourite colour"
+    ],
+    "answer": 0,
+    "why": "Prevents fraud."
+   },
+   {
+    "q": "Insurance protects against",
+    "options": [
+     "financial loss",
+     "studying",
+     "saving",
+     "interest"
+    ],
+    "answer": 0,
+    "why": "Covers risk."
+   },
+   {
+    "q": "Money kept for emergencies is",
+    "options": [
+     "emergency fund",
+     "loan",
+     "tax",
+     "fine"
+    ],
+    "answer": 0,
+    "why": "Safety cushion."
+   },
+   {
+    "q": "Needs are things that are",
+    "options": [
+     "essential",
+     "luxury",
+     "wasteful",
+     "gifts"
+    ],
+    "answer": 0,
+    "why": "Food, shelter, clothes."
+   },
+   {
+    "q": "A credit card spends",
+    "options": [
+     "borrowed money",
+     "your savings only",
+     "free money",
+     "gift money"
+    ],
+    "answer": 0,
+    "why": "Must be repaid."
+   },
+   {
+    "q": "Fixed deposit gives",
+    "options": [
+     "fixed interest",
+     "no interest",
+     "loss",
+     "tax free always"
+    ],
+    "answer": 0,
+    "why": "Locked period."
+   },
+   {
+    "q": "Debit card uses",
+    "options": [
+     "your bank balance",
+     "loan",
+     "gift",
+     "credit limit"
+    ],
+    "answer": 0,
+    "why": "Direct from account."
+   },
+   {
+    "q": "Fraud call asks for OTP; you should",
+    "options": [
+     "refuse",
+     "share",
+     "post online",
+     "sell"
+    ],
+    "answer": 0,
+    "why": "OTP is secret."
+   },
+   {
+    "q": "Inflation means",
+    "options": [
+     "rise in general prices",
+     "fall in prices",
+     "no change",
+     "free goods"
+    ],
+    "answer": 0,
+    "why": "Money buys less."
+   },
+   {
+    "q": "Compound interest is interest on",
+    "options": [
+     "principal plus earlier interest",
+     "principal only",
+     "tax",
+     "loan only"
+    ],
+    "answer": 0,
+    "why": "Grows faster."
+   },
+   {
+    "q": "Savings = income minus",
+    "options": [
+     "expenses",
+     "savings",
+     "tax only",
+     "interest"
+    ],
+    "answer": 0,
+    "why": "What is left."
+   },
+   {
+    "q": "Which protects health costs?",
+    "options": [
+     "Health insurance",
+     "Lottery",
+     "Gold chain",
+     "Credit card"
+    ],
+    "answer": 0,
+    "why": "Covers medical expenses."
+   }
+  ]
+ },
+ "Social Science / From Ideas to Startups": {
+  "notes": {
+   "dt": "Startup journey",
+   "d": {
+    "t": "flow",
+    "x": [
+     "Idea",
+     "Market research",
+     "Business plan",
+     "Funding",
+     "Launch",
+     "Grow"
+    ]
+   },
+   "s": [
+    [
+     "Entrepreneur",
+     [
+      "Person who starts a business, takes risk and creates value.",
+      "Qualities: creativity, risk-taking, patience, leadership."
+     ]
+    ],
+    [
+     "Steps",
+     [
+      "Find a problem; test the idea with customers; prototype.",
+      "Business plan: product, customers, costs, profit."
+     ]
+    ],
+    [
+     "Funding and growth",
+     [
+      "Own savings, loans, angel investors, venture capital.",
+      "Profit = revenue − cost. Startup India supports new ventures."
+     ]
+    ]
+   ],
+   "k": [
+    "A startup solves a real problem.",
+    "Test the idea early.",
+    "Profit = revenue minus cost."
+   ],
+   "x": [
+    "A pitch is a short talk to convince investors.",
+    "A unicorn is a startup valued at $1 billion or more.",
+    "Startup India was launched in 2016."
+   ],
+   "f": "Many famous companies began in small garages."
+  },
+  "qs": [
+   {
+    "q": "Person who starts a business",
+    "options": [
+     "entrepreneur",
+     "consumer",
+     "auditor",
+     "tourist"
+    ],
+    "answer": 0,
+    "why": "Takes risk to create value."
+   },
+   {
+    "q": "First step of a startup",
+    "options": [
+     "a good idea",
+     "profit",
+     "tax",
+     "closing"
+    ],
+    "answer": 0,
+    "why": "Idea comes first."
+   },
+   {
+    "q": "Profit equals",
+    "options": [
+     "revenue − cost",
+     "cost − revenue",
+     "revenue + cost",
+     "price only"
+    ],
+    "answer": 0,
+    "why": "Earnings left after costs."
+   },
+   {
+    "q": "Investors give",
+    "options": [
+     "funding",
+     "free goods",
+     "laws",
+     "votes"
+    ],
+    "answer": 0,
+    "why": "Money for equity."
+   },
+   {
+    "q": "Market research helps",
+    "options": [
+     "know customer needs",
+     "avoid customers",
+     "raise tax",
+     "stop work"
+    ],
+    "answer": 0,
+    "why": "Tests demand."
+   },
+   {
+    "q": "Prototype is a",
+    "options": [
+     "first working model",
+     "final profit",
+     "tax form",
+     "loan"
+    ],
+    "answer": 0,
+    "why": "Used for testing."
+   },
+   {
+    "q": "Customer feedback helps",
+    "options": [
+     "improve the product",
+     "hide the product",
+     "raise tax",
+     "cut market"
+    ],
+    "answer": 0,
+    "why": "Learn needs."
+   },
+   {
+    "q": "Revenue is",
+    "options": [
+     "income from sales",
+     "cost",
+     "tax",
+     "loan"
+    ],
+    "answer": 0,
+    "why": "Money received."
+   },
+   {
+    "q": "Cost includes",
+    "options": [
+     "raw material and wages",
+     "revenue",
+     "profit",
+     "interest earned"
+    ],
+    "answer": 0,
+    "why": "What business spends."
+   },
+   {
+    "q": "Brand is",
+    "options": [
+     "a name and identity",
+     "a machine",
+     "a tax",
+     "a loan"
+    ],
+    "answer": 0,
+    "why": "Builds trust."
+   },
+   {
+    "q": "Risk in business means",
+    "options": [
+     "chance of loss",
+     "sure profit",
+     "free money",
+     "no work"
+    ],
+    "answer": 0,
+    "why": "Uncertainty."
+   },
+   {
+    "q": "Start-up India supports",
+    "options": [
+     "new businesses",
+     "only banks",
+     "only exporters",
+     "only farms"
+    ],
+    "answer": 0,
+    "why": "Government initiative."
+   },
+   {
+    "q": "Loan must be",
+    "options": [
+     "repaid with interest",
+     "ignored",
+     "gifted",
+     "taxed only"
+    ],
+    "answer": 0,
+    "why": "A borrowing."
+   },
+   {
+    "q": "Innovation means",
+    "options": [
+     "new idea or method",
+     "copying",
+     "stopping",
+     "hiding"
+    ],
+    "answer": 0,
+    "why": "Creates value."
+   },
+   {
+    "q": "MSME stands for micro, small and",
+    "options": [
+     "medium enterprises",
+     "metal",
+     "market",
+     "money"
+    ],
+    "answer": 0,
+    "why": "Business size categories."
+   }
+  ]
+ }
+}
